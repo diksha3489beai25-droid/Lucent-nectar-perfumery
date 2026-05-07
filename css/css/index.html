@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lucent Nectar Perfumery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo"><i>Lucent Nectar Perfumery</i></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="mens.html">Men's Perfume</a>
+<a href="womens.html">Women's Perfume</a>
+<a href="attars.html">Attars</a>
+<a href="about.html">About</a>
+<a href="cart.html">🛒</a>
+<a href="login.html" id="loginBtn">Login</a>
+<button onclick="logout()" id="logoutBtn">Logout</button>
+</nav>
+
+<script>
+let loginBtn = document.getElementById("loginBtn");
+let logoutBtn = document.getElementById("logoutBtn");
+
+if(localStorage.getItem("loggedIn") === "true") {
+    loginBtn.style.display = "none";
+    logoutBtn.style.display = "inline-block";
+} else {
+    loginBtn.style.display = "inline-block";
+    logoutBtn.style.display = "none";
+}
+</script>
+
+<div class="search-bar">
+<input type="text" placeholder="Search perfume">
+<button onclick="mySearch()">Search</button>
+</div>
+
+</header>
+
+
+<section class="headline">
+
+<h1>Luxury Fragrances</h1>
+<p>Discover your signature scent</p>
+
+</section>
+
+
+<section class="products">
+
+<div class="container">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREY8SYb246m99jDVX8_1X2uULHrDP992YPqQ&s">   
+<h3>Men's Perfume</h3>
+</div>
+
+<div class="container">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvTtoxGlHKdGbQmwISaYdM334LLkVTzlURfQ&s">
+<h3>Women's Perfume</h3>
+</div>
+
+<div class="container">
+<img src="https://darulmisk.com/cdn/shop/files/Murshid.png?v=1729936762">
+<h3>Premium Attars</h3>
+</div>
+
+<div class="container">
+    <img src="https://www.isakfragrances.com/cdn/shop/articles/Page_5_2.jpg?v=1772042017&width=1600">
+</div>
+<h1>What Truly Goes Into Signature Fragrance Development for Brands</h1>
+<p>After our consultation call, we work closely on developing the first set of samples. 
+    The first set of sample will have multiple samples created around the brief 
+    & will direction to the overall ...</p><br>
+    <h3>SHOP</h3>
+    <h1>THE BEST SELLERS</h1>
+</section>
+
+<div class="contain">
+    <img src="https://www.isakfragrances.com/cdn/shop/files/Beige_Grey_Aesthetic_Minimalist_Promotional_Photo_Collage_Banner_2500_x_900_px.png?v=1772506936&width=2000">
+</div>
+
+<h1>OUR STORY</h1>
+<p>The unrivalled fragrance formulations along with the lingua franca graced with the ever so famous tehzeeb and nazaaqat of the city of Lucknow, 
+    spreading and winning discerning patronage across regions.
+     Over the last century, our fragrance house has managed to build and blossom the business driven by the artistry
+      and perfection of hand blending and not commercial priorities; along with a keen inherited nose, 
+      counting 170 years and 6 generations to be precise. What our recipe is, is hard to divulge, but we acknowledge,
+       it is a dream commission.</p>
+<br><br>
+
+<footer>
+<p>© 2026 Lucent Nectar Perfumery</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+checkLogin();
+</script>
+
+</body>
+</html>

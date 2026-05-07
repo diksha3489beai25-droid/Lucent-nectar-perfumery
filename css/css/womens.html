@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Women's Perfume</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo"><i>Lucent Nectar Perfumery</i></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="mens.html">Men's Perfume</a>
+<a href="womens.html">Women's Perfume</a>
+<a href="attars.html">Attars</a>
+<a href="about.html">About</a>
+<a href="cart.html">🛒</a>
+<button onclick="logout()">Logout</button>
+</nav>
+
+<script>
+let loginBtn = document.getElementById("loginBtn");
+let logoutBtn = document.getElementById("logoutBtn");
+
+if(localStorage.getItem("loggedIn") === "true") {
+    loginBtn.style.display = "none";
+    logoutBtn.style.display = "inline-block";
+} else {
+    loginBtn.style.display = "inline-block";
+    logoutBtn.style.display = "none";
+}
+</script>
+
+</header>
+
+<section class="headline">
+<h1>Women's Perfume Collection</h1>
+</section>
+
+<section class="products">
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQKr-Plk7enefUuYeYaIjKTYPc0CPzL9XySCANYSdJGmPalYILPdV8XifejnyOaGpWJ5FpnOOA71sfrMdYC68FxTsC6kmaaGcKHKTYnVoJFEXKX7p6flupX0mo">
+<h3>Rose Blossom</h3>
+<h5>₹675</h5>
+<button onclick="addToCart('Rose Blossom', 675)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR6z-ngcCrMvdpO7F6guPu6FAKN4wI2l74h3Q_89ukUJWOztssdLtHWMhKeOqXy_7glGDCUa2YRpuUa2Q8dCR4TBeRBVsKGMX4Lmel7Sm2ztaXMsI2uiv16qrw">
+<h3>Floral Elegance</h3>
+<h5>₹675</h5>
+<button onclick="addToCart('Floral Elegance', 675)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRWrRA-uFcgS92wH5IGT93SEsUJ5msbXi8kJvl3aWAmDWtRAo3EErSfrkFGzFIeF44T_gjk7Av0M2lEUsQ7ftg-Sp48nDjvCBYd_75RznJUPV4kSoJ2ZThhNQ">
+<h3>Flower Organics PINK SOUL</h3>
+<h5>₹1,050</h5>
+<button onclick="addToCart('Flower Organics PINK SOUL', 1050)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTz62Q5Rh7SUjXUVbEdh6p9mNASvIJhlfMu8PgqZav7GC6eTzkG8R-qSoRHye1EcLRtEaZ4V4J-4bxvBGvwhXdYHzy8GK4h2hq6qE1IKhsLngPhthn6C2kA6cc">
+<h3>Rose Noir</h3>
+<h5>₹3,040</h5>
+<button onclick="addToCart('Rose Noir', 3040)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://cdn.grofers.com/da/cms-assets/cms/product/b916518e-e576-4e52-a8a0-7af82818b50d.jpg">
+<h3>Vokka Uff Vanila for women 100 ml perfume</h3>
+<h5>₹450</h5>
+<button onclick="addToCart('Vokka Uff Vanila for women 100 ml perfume', 450)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://www.thearchies.in/cdn/shop/files/image_2024-10-15_121533795.png?v=1749620368">
+<h3>Wottagirl! Bella</h3>
+<h5>₹500</h5>
+<button onclick="addToCart('Wottagirl! Bella', 500)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS2gTzBSh_IrZ8XZ6yzVimoEDYE9-GZciKq54Uqbf04jnWOeic5ugVNAZsiezJAdnEm8klrPG7J5-FMPCcfFqT3RwM85fYkJaXbpmceVyblIp-bHwwneE6rHC8">
+<h3>Caroline herrara good girl edp 80 ml for womens</h3>
+<h5>₹5,999</h5>
+<button onclick="addToCart('Caroline herrara good girl edp 80 ml for womens', 5,999)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://media6.ppl-media.com/mediafiles/blogs/Best_Perfume_For_Women_5d7618496e.PNG">
+<h3>Swiss Beauty Wild Flower EDP</h3>
+<h5>₹764</h5>
+<button onclick="addToCart('Swiss Beauty Wild Flower EDP', 764)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://images.mamaearth.in/wysiwyg/new-plp/plp/png/Perfumes/woods.png?format=auto">
+<h3>ALARA</h3>
+<h5>₹2,625</h5>
+<button onclick="addToCart('ALARA', 2,625)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://www.skinn.in/dw/image/v2/BKMH_PRD/on/demandware.static/-/Sites-Skinn-product-catalog/default/dwd7a2087b/images/Skinn/hi-res/FNRW03PC_1.jpg?sw=360&sh=360">
+<h3>Miss Dior</h3>
+<h5>₹7,499</h5>
+<button onclick="addToCart('Miss Dior', 7,499)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://www.frenchessence.com/cdn/shop/files/Womens-pack-of-3_jpg.jpg?v=1772093307&width=1946">
+<h3>Cherry wine</h3>
+<h5>₹899</h5>
+<button onclick="addToCart('Cherry wine', 899)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://media-uk.landmarkshops.in/cdn-cgi/image/h=550,w=550,q=85,fit=cover/lifestyle/1000007725482-1000007725481_01-2100.jpg">
+<h3>Bergamot Beaute</h3>
+<h5>₹389</h5>
+<button onclick="addToCart('Bergamot Beaute', 389)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqxhfFd6STT8tKlq3UqH7NdDYYRMQqwBMN9w&s">
+<h3>Parag Fragrances Blue for ladies</h3>
+<h5>₹555</h5>
+<button onclick="addToCart('Parag Fragrances Blue for ladies', 555)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDSiDDo0IwYLi2mlq72LVii0KIoPlM0KDWRg&s">
+<h3>Carlton london</h3>
+<h5>₹872</h5>
+<button onclick="addToCart('Carlton london',872 )">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2026/JANUARY/30/o7KKjPFD_05c4c017adae4d3a9937e2312e6362de.jpg">
+<h3>Gucci Flora Gardenia perfume</h3>
+<h5>₹10,500</h5>
+<button onclick="addToCart('Gucci Flora Gardenia perfume',10,500)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2026/FEBRUARY/13/cQhzujid_fbad954d702c41d0a3dbebad2a2098ad.jpg">
+<h3>Miss Gorgeous perfume</h3>
+<h5>₹664</h5>
+<button onclick="addToCart('Miss Gorgeous perfume', 664)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcSZgE_diYHe6fY-20-BFBscjmaEE1Lv3cSg&s">
+<h3>Victoria Secret Bombshell</h3>
+<h5>₹4,499</h5>
+<button onclick="addToCart('Victoria Secret Bombshell', 4,499)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ6b27qSwC-oeFRXVuH6ZYhBqftfWWv1HBSQ&s">
+<h3>Christian Dior</h3>
+<h5>₹21,999</h5>
+<button onclick="addToCart('Christian Dior', 21,999)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIadi1Xt8k7egciHlJ6P4Hfb_KDT072HUSMA&s">
+<h3>Ajmal women</h3>
+<h5>₹1,199</h5>
+<button onclick="addToCart('Ajmal women', 1,199)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4I_tT6z69s8dH12WCj5tGtRdnWJCYLCW1WQ&s">
+<h3>Bella Vita Luxury perfumes gift set</h3>
+<h5>₹466</h5>
+<button onclick="addToCart('Bella Vita Luxury perfumes gift set', 466)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://in.ajmal.com/cdn/shop/files/MYWONDER_EDP_85ML_1.jpg?v=1718976598&width=1600">
+<h3>Mama earth int the sunset</h3>
+<h5>₹854</h5>
+<button onclick="addToCart('Mama earth int the sunset',854)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFMLCBqRQVAfOmat10-iKhdEBIUYA3bR5PaA&s">
+<h3>Engage Brazilian Maracuja Wine perfume</h3>
+<h5>₹377</h5>
+<button onclick="addToCart('Engage Brazilian Maracuja Wine perfume', 377)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+</section>
+
+<footer>
+<p>Lucent Nectar Perfumery</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+checkLogin();
+</script>
+
+</body>
+</html>

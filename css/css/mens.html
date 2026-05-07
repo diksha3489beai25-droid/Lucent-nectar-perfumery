@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Men's Perfume</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo"><i>Lucent Nectar Perfumery</i></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="mens.html">Men's Perfume</a>
+<a href="womens.html">Women's Perfume</a>
+<a href="attars.html">Attars</a>
+<a href="about.html">About</a>
+<a href="cart.html">🛒</a>
+<button onclick="logout()">Logout</button>
+</nav>
+
+<script>
+let loginBtn = document.getElementById("loginBtn");
+let logoutBtn = document.getElementById("logoutBtn");
+
+if(localStorage.getItem("loggedIn") === "true") {
+    loginBtn.style.display = "none";
+    logoutBtn.style.display = "inline-block";
+} else {
+    loginBtn.style.display = "inline-block";
+    logoutBtn.style.display = "none";
+}
+</script>
+
+</header>
+
+<section class="headline">
+<h1>Men's Perfume Collection</h1>
+</section>
+
+<section class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539">
+<h3>Royal Oud</h3>
+<h5>₹999</h5>
+<button onclick="addToCart('Royal Oud', 999)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl0__FYErAndec_qFQRJ96N5eS9AUldUFmvw&s">
+<h3>Night Musk</h3>
+<h5>₹675</h5>
+<button onclick="addToCart('Night Musk', 675)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSNAhADGw0BXhhbyDvoiMGpU71F_cXttkS286HHdSGSy0eMOP-0rtthQgWUTl9rlzRx_j7qRPXnKbTq6GRAlYhteKkrPaQwm7IW5ZCrhv11&usqp=CAc">
+<h3>Amber concentrated </h3>
+<h5>₹225</h5>
+<button onclick="addToCart('Amber concentrated', 225)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQvO42dWsb-YdrHKTCmk23fM6DPne98u4gWxcL0UxdOkD7N4GCtf6G-tJ8FDyH8zRMjGR7mjeHrmTh0GJhl2ABs23pkW53IVa9vwlVFZITBUTcI76cFNjd94O9gl7D5h1QRE3moVA&usqp=CAc">
+<h3>ZAAR</h3>
+<h5>₹2,625</h5>
+<button onclick="addToCart('ZAAR', 2,625)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRvoZSCMkRg20djNcNycOYgVPkIb1B44Bz3jqbMyshsPF__qSxnSJopejS5Ju2tvs0_iSpc9OQKDGtXS68yHQZppwC2M7VBkwUxkVdH9HKW&usqp=CAc">
+<h3>Arochem Arome Royality scent</h3>
+<h5>₹298</h5>
+<button onclick="addToCart('Arochem Arome Royality scent', 298)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT_WdiDxCWf9S2DdDsK5NZmxiJyAMvuZj7YrK8CLwrxDfBb1wCiehtyjx4wB0iXzkHvS2hw7jSGMsuZnCUnjWvhve0BQlqucipKgrmnZ-o">
+<h3>Bella Vita</h3>
+<h5>₹899</h5>
+<button onclick="addToCart('Bella Vita', 899)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRRj4RBvqmob7Ir6Dti8GiLqw2oBdSRHeTDw8UOfNm2OCoaGQYa5luVj07VOK9hyk7hSDdzFUi-YGAYKmCFKT-D23X2Xv2JUO9gA-hWummr640zo0AvI5Ig">
+<h3>Jaguar</h3>
+<h5>₹1,695</h5>
+<button onclick="addToCart('Jaguar', 1,695)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="data:image/jpeg;base64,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">
+<h3>Celine Repitile </h3>
+<h5>₹5,768</h5>
+<button onclick="addToCart('Celine Repitile',5,768)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQgj_7rN6XlMFxFP-lQpxlEqg4UONVF8nHnZKDa70dPDCcmBT7bdBOUAuYvmmQDg_IRwx4frtnkNd_aRTxBwt0vyuBg0xP29Tga9ifg69usP9OwNYNjbYPQ">
+<h3>Skinn by Titan Raw Instict Perfume</h3>
+<h5>₹2,895</h5>
+<button onclick="addToCart('Skinn by Titan Raw Instict Perfume', 2,895)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSZElTUUDv3vNpgp6TRdTaN3QbiFLt3sRVTR8h_iSC-ODgEK0gdJc3rGaQgOwMr0aN5N_el-3gdtRBWBS_vbUnRPX_1PaKx">
+<h3>Beardo whisky Smoke</h3>
+<h5>₹275</h5>
+<button onclick="addToCart('Beardo whisky Smoke', 275)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT6rjvICpIza6NI30tpWm2mMU-BlRfLfPNt-5eUjiOUED0cOSa2QoNQ_55AdvH70S7ZcLqXqz-FVYWoRyD2J0QY35vicqTc">
+<h3>Dior Sauvage</h3>
+<h5>₹810</h5>
+<button onclick="addToCart('Dior Sauvage', 810)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRbjkrnWxnlKlesvhbmxeF_H3eJY9UcqdCrogGF3Pqt_Bn-arf9eKF3rUyGyUrM3zlceLydT-Qi4JZaDGWcjwmSWYHZT36m3mKhxtlX5pazfzSJxppxkrA62A">
+<h3>Yardley London Gentleman Classic</h3>
+<h5>₹455</h5>
+<button onclick="addToCart('Yardley London Gentleman Classic', 455)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTJKXPd2DQyqqjhLAt69j8tVcNW2rUlJHFa6BjpJMkXI2hSAHfrdHCaSx3hn4ALMEOqF7lYkiEe4RYfixBpabobDAiiYn_cx2CF-PTzHQyRKy4b2I3Bhuqpag">
+<h3>Jean Paul Gaulitier</h3>
+<h5>₹6,597</h5>
+<button onclick="addToCart('Jean Paul Gaulitier', 6,597)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQpIBD0OC9ZcOHwYqyBULESBnkw55qm2vj_aR1c8qsEeTdgpMXDCDar4JiSE3t4Npr0Iledcs7vLoQ3gmhpZwhtgZvD3jCazi0YITPCAv6tMqXAy9NzHDA7FbFO7dwHQttNThfA8A&usqp=CAc">
+<h3>VOKKA Thai Oud</h3>
+<h5>₹399</h5>
+<button onclick="addToCart('VOKKA Thai Oud', 399)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQoCzdQNyJw50P0pZ2fd4T0xtl3bb3AETNYXWAjN6SCmgebn-XhEucG2dCVzf16kq2qRkKDghVDPfzhpEAurAbdDbqTihZu1m9AkhnsCuttpQB4rPQLD67MhJG3dc1CfQ_am77nSFHZEtDG&usqp=CAc">
+<h3>Zumar</h3>
+<h5>₹12,480</h5>
+<button onclick="addToCart('Zumar', 12,480)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRui2uAMdbBcsufTWQ2QtOmkjkywpgGkdLlT5K06hSNskDm4p5vpWnTT9GpAhnDrOQwUKwZrk1sUMRAErRdZ_8hf26DxX36ibqfk3T42quYAOGM9oNi3Hbk8HBwkV3L&usqp=CAc">
+<h3>Mayin Mysore sandalwood</h3>
+<h5>₹299</h5>
+<button onclick="addToCart('Mayin Mysore sandalwood', 299)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcREeSwoZBcLnRAm-_46toT5Qfio3-7Z5uj2r0WDFWgvlSJCAHhZitlD2jaLJWPMNTb_jtqPU26eSIHd5JCqqZhk_BeCLT5MFKaZ6ebU42j8Ev7D35OwDZllXCoDpgrzJvnHeYT0eoxVW-M&usqp=CAc">
+<h3>Truefitt & Hill</h3>
+<h5>₹3600</h5>
+<button onclick="addToCart('Truefitt & Hill', 3600)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ1ewktjIqs7zK01A4HIxzDINUxf8h4lRrdCEbN-9e0B1D0MIGSC4ddvIUHxtVYQqTZNhadO8sYFCy0A4boMVjiyIPIFONTdsh7XCC28LhKdqUOw1Wy0aEYFaMdjU4w-Sr-soblBxgb&usqp=CAc">
+<h3>Dubai Tales Golden perfume</h3>
+<h5>₹256</h5>
+<button onclick="addToCart('Dubai Tales Golden perfume', 256)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQO6NlKh4uBqyy5vlNPiR3yWNTcDTqoNZZx50_t8EMQu0zMro5uheJu84VfU19WJVQUVwwwRGl-r6LzFGQoG6mr7cCkq5WGpvtWNHs9aI-dLt25lh1X2A0S1g&usqp=CAc">
+<h3>French essence</h3>
+<h5>₹213</h5>
+<button onclick="addToCart('French essence', 213)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+</section>
+
+<footer>
+<p>Lucent Nectar Perfumery</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+checkLogin();
+</script>
+
+</body>
+</html>

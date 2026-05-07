@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo"><i>Lucent Nectar Perfumery</i></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="mens.html">Men's Perfume</a>
+<a href="womens.html">Women's Perfume</a>
+<a href="attars.html">Attars</a>
+<a href="about.html">About</a>
+<a href="cart.html">🛒</a>
+<button onclick="logout()">Logout</button>
+</nav>
+
+<script>
+let loginBtn = document.getElementById("loginBtn");
+let logoutBtn = document.getElementById("logoutBtn");
+
+if(localStorage.getItem("loggedIn") === "true") {
+    loginBtn.style.display = "none";
+    logoutBtn.style.display = "inline-block";
+} else {
+    loginBtn.style.display = "inline-block";
+    logoutBtn.style.display = "none";
+}
+</script>
+
+</header>
+
+<section class="about">
+
+<h1>About Lucent Nectar Perfumery</h1>
+
+<p>
+
+Lucent Nectar Perfumery is a luxury fragrance brand dedicated to creating
+high-quality perfumes and traditional attars. Our fragrances are crafted
+using premium ingredients to provide long-lasting and elegant scents.
+
+We believe that fragrance is a reflection of personality. Our collection
+for men and women is designed to bring confidence, sophistication, and
+memorable experiences.
+
+</p>
+<div class="container">
+<img src="https://fraganote.com/cdn/shop/files/IMG_7726.jpg?v=1771924358&width=1920">
+</div>
+<h1>Our Story</h1>
+<p>lucent nector, inspired by the Hindi word ‘Ishq,’ 
+    embodies the soul of Uttar Pradesh—a timeless blend of passion and artistry. 
+    Our journey began in Lucknow’s royal courts of the 1850s, when Mr. 
+    Chhunnamal Vijayvergiya crafted a scent so enchanting it redefined Indian perfumery.
+    Over six generations, we’ve preserved the heritage of hand-blended formulations while embracing modernity, 
+    creating fragrances that are experiences—rich in nostalgia yet relevant to today.
+    Rooted in artisanal craftsmanship and originality, Isak thrives on the balance of tradition and innovation,
+     offering scents that echo stories of legacy, love, and an enduring commitment to the art of perfumery.</p>
+
+     <h1>WE BELIEVE IN LESS FAKE, MORE REAL</h1>
+     <div class="container">
+     <img src="https://cdn.shopify.com/s/files/1/1036/0119/files/1_revised.gif?v=1734434449&width=768">
+     </div>
+<br><br>
+     <div class="container">
+     <img src="https://cdn.shopify.com/s/files/1/1036/0119/files/3_2x_9eda169e-fbf5-4a8d-9af3-861669d3f87f.png?v=1734431420&width=768">
+     </div>
+<br><br>
+     <div class="container">
+     <img src="https://cdn.shopify.com/s/files/1/1036/0119/files/5_3da2089f-ae68-484f-ac69-5f066c882f9d.gif?v=1734434944&width=768">
+     </div>
+     
+     <h1><i>Passion Meets Legacy in every Scent</i></h1>
+     <p>Lucent nectaris a legacy rooted in love, artistry, and the essence of tradition.
+    , meaning passion or deep love, 
+    Lucent nectar carries forward the spirit of its origins in Uttar Pradesh, where our story began over 170 years ago.
+    In a world shifting towards mass production, we stand as a beacon of authenticity, creating artisanal fragrances that transcend time.
+     With a blend of heritage and innovation, ISAK is more than a perfume; it is an experience—a tribute to the enduring romance of Indian perfumery. 
+     Perfected the art of fortunate balance and proportion, our perfumery creates progressive compositions for today.
+
+</p>
+
+     <div class="container">
+     <img src=https://cdn.shopify.com/s/files/1/1036/0119/files/Layer_2_2x_4a2f2123-34db-4bfc-b741-631c48cba9d7.png?v=1734943215&width=768">
+     </div>
+<br><br>
+     <div class="container">
+     <img src="https://cdn.shopify.com/s/files/1/1036/0119/files/4.gif?v=1734434943&width=768">
+     </div>
+<br><br>
+     <div class="container">
+     <img src="https://cdn.shopify.com/s/files/1/1036/0119/files/6_2x_72699018-d37b-475a-bc2b-02de2519bced.png?v=1734431770&width=768">
+     </div>
+
+     <h1>OUR PHILOSPHY</h1>
+     <h1>Celebrating Heritage, Craft, and the Art of Timeless Fragrance.</h1>
+     <p>At Lucent nectar, we honor the royal legacy of Lucknow by merging centuries-old traditions with modern ingenuity.
+         Every creation begins with handpicked rare ingredients, crafted through meticulous,
+          hand-blended techniques that evoke profound emotions and nostalgic memories.
+           Our commitment to excellence ensures that tradition and innovation come together in harmony,\
+            crafting perfumes that are both soulful and contemporary.
+             We believe in the art of storytelling through scent—each bottle is a testament to our unwavering dedication to authenticity and passion,
+              leaving an unforgettable impression on all who wear it.
+
+</p>
+</section>
+
+<footer>
+<p>© Lucent Nectar Perfumery</p>
+<h1>CONTACT US</h1>
+<p>+91 7571836190</p>
+<p>contactus@lucentnector.com</p>
+<p>Mon-fri|10:00AM-6:30PM(IST)</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+checkLogin();
+</script>
+
+</body>
+</html>

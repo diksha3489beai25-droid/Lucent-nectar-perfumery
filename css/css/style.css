@@ -1,0 +1,150 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:blanchedalmond;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:#000;
+color:white;  
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#f4c542;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-size:16px;
+}
+
+nav a:hover{
+color:#f4c542;
+}
+
+/* SEARCH */
+
+.search-bar input{
+padding:7px;
+border-radius:4px;
+border:none;
+}
+
+.search-bar button{
+padding:7px 10px;
+border:none;
+background:#f4c542;
+cursor:pointer;
+}   
+
+/* HEADLINE */
+
+.headline{
+text-align:center;
+padding:70px;
+background:whitesmoke;
+}
+
+.headline h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.headline p{
+color:#555;
+}
+
+/* PRODUCTS */
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px;
+flex-wrap:wrap;
+}
+
+.card{
+background:whitesmoke;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+padding:15px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+.container img{
+    width:500px;
+    text-align:center;
+}
+
+.contain img{
+    width: 1520px;
+}
+
+/* ABOUT */
+
+.about{
+padding:70px;
+text-align:center;
+max-width:800px;
+margin:auto;
+line-height:1.7;
+}
+
+/* FOOTER */
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/*login*/
+.login-container {
+    width: 300px;
+    margin: 100px auto;
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.login-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.login-container button {
+    padding: 10px 20px;
+    background: #f4c542;
+    border: none;
+    cursor: pointer;
+}

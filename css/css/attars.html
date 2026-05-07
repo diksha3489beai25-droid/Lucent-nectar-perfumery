@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Attars</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo"><i>Lucent Nectar Perfumery</i></div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="mens.html">Men's Perfume</a>
+<a href="womens.html">Women's Perfume</a>
+<a href="attars.html">Attars</a>
+<a href="about.html">About</a>
+<a href="cart.html">🛒</a>
+<button onclick="logout()">Logout</button>
+</nav>
+
+<script>
+let loginBtn = document.getElementById("loginBtn");
+let logoutBtn = document.getElementById("logoutBtn");
+
+if(localStorage.getItem("loggedIn") === "true") {
+    loginBtn.style.display = "none";
+    logoutBtn.style.display = "inline-block";
+} else {
+    loginBtn.style.display = "inline-block";
+    logoutBtn.style.display = "none";
+}
+</script>
+
+</header>
+
+<section class="headline">
+<h1>Premium Attars</h1>
+</section>
+
+<section class="products">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTdT1ssc_FEZ4P3OYnNcXyfC7v-CIR8qY09A&s">
+<h3>Sandal Attar</h3>
+<h5>₹499</h5>
+<button onclick="addToCart('Sandal Attar', 499)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594035910387-fea47794261f">
+<h3>Oud Attar</h3>
+<h5>₹1999</h5>
+<button onclick="addToCart('Oud Attar', 1999)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS4KwvRRdnSxA7DBlrl0bLpCg6s_XTBXSWLeeuLPV6b4Bl-Uju9yUyvJidvS9V3cy5ZQQCgUqBkeWI7C6wPn51O4NqcntvB9HJkz1g_XwbOJKYD_REFyiLU&usqp=CAc">
+<h3>Rooh gulab no.ol 12ml</h3>
+<h5>₹7,872</h5>
+<button onclick="addToCart('Rooh gulab no.ol 12ml', 7,872)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQsRwHFvjIC4eo2ouVmTXvVLxHgjyVulMVSPVkM2TWAyvQrOIt7eXonvsd0tvxRfxXgaU-kPlorl3I66nuEU1g2lkuHeBZps5SofxwySlgOzYP79fbwRtsGqg&usqp=CAc">
+<h3>Ozy collection non alcohlic attar</h3>
+<h5>₹231</h5>
+<button onclick="addToCart('Ozy collection non alcohlic attar', 231)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR4LaeamPos8gcH5YK-CqHLLnArSsk-LAsGo2z_qJtdqrh3IFCd6Uuqv1MptjWlDRmcj3EonumXEQ1jM2KQYCHvNkgkBhZ3WgkkXZWoLgiw-MNYv8UDy9eEXk70TNe2o9eh49EwOidhUQ&usqp=CAc">
+<h3>ZAAR</h3>
+<h5>₹2,625</h5>
+<button onclick="addToCart('ZAAR', 2,625)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSYapj4RNejKBVuapR1cuPj-BsGwetWTGrsGvKbly_5_yTlpc6ahNKNSgOsWq2xt9hFX2ukuIQ1RJim8pa6svkZkZ5RIj-O6pwuMjHbfwUH9P8xr8w3I7w0txcpIkiudToKRghHJpi4qQ&usqp=CAc">
+<h3>parag fragrances</h3>
+<h5>₹2,789</h5>
+<button onclick="addToCart('parag fragrances', 2,789)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ5_CRRNt3mEP6Wp050531qajn3xYr_YTwUyxL4QOIFTsWfCEEWtUf79INRqEzR6IT7vwSZNlwNC2ucqTg0F98v5det5yp9bqn6TXc02sBTQEFY3XXNWW7I&usqp=CAc">
+<h3>AI Afaqi The rose herbal attar</h3>
+<h5>₹300</h5>
+<button onclick="addToCart('AI Afaqi The rose herbal attar', 300)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQxTqlYOr7_HWNePMIKqKUf84Y_ag22J-RB4nMhZxpW1dWAlI15_mBWhsMmvnKQFm9a2uiBm_BMCe1SBUqEir5qXyi4YqhaLLG5nc1f6eyNrFbootKLal6Sy1ezMEuA-hTiXCxhjWs&usqp=CAc">
+<h3>Amal</h3>
+<h5>₹700</h5>
+<button onclick="addToCart('Amal', 700)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSe7shCiy2QqJiDyx_BAYUnyrcyNwvP5QcCSl0RRLKJLz0N09iZIFOOsaqr5QioU1pw2Z9trcDGd5QY2jAEDhCl6zXUOwpVKN9kD9gV9w8pHZWBiXKVYcMl&usqp=CAc">
+<h3>Attar-100% pure </h3>
+<h5>₹174</h5>
+<button onclick="addToCart('Attar-100% pure', 174)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRsIX0WT_V-aWsoGEMopajDt9b8xO0ILCLUuFUA7z-nN-NglleeAV6p5F1L5dXwRee_aAD4SMKLLZQTyYUX_yI0xobXPMz_JjNjLJjse7qU6CoXqSDjw0v1-uo&usqp=CAc">
+<h3>Veena Attar</h3>
+<h5>₹548</h5>
+<button onclick="addToCart('Veena Attar', 548)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSoVGLNDX2giyI9f8uVgNRsBr55UTYbUGg-U1fH8db3Udk9Z3xykqo5F-ucpzSw2F8vomJQv6NSCqtObhtVXxkr8MMUMl4fokuWaVYzZ2oRtpNy2VNS7QjELQ&usqp=CAc">
+<h3>HAIQAATAR-8ml</h3>
+<h5>₹148</h5>
+<button onclick="addToCart('HAIQAATAR-8ml',148 )">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQYL5PXSsCx8OwdbtSpT16-u4kF3WP7Ds4bG3NAXneRf-UoaxaoOrm5o-TkM0a2DmfGDSzSNeTfmBi2BJy_6ygV9BAIHkmsKqmaW0pbfRZvHjFAKuNbkWDtfLs&usqp=CAc">
+<h3>Jannat E Zuhur(100ml)</h3>
+<h5>₹5,490</h5>
+<button onclick="addToCart('Jannat E Zuhur(100ml)',5,490 )">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQW1oRewgOakc6RfF5nNQY-42-Ubo0qaMvsj8SVOciwxMeUuB9SI87uboAIbZoTsl2y8NsWy-SIn8BMThKSXuwFvX9YstrOIc76g9FvzfeWaVm5dmeBinKtXiVvmaFd-vqSisTt4A&usqp=CAc">
+<h3>Ajmal Khofooq Luxury Attar 18ml</h3>
+<h5>₹1,200</h5>
+<button onclick="addToCart('Ajmal Khofooq Luxury Attar 18ml',1,200 )">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRmUgrc7FzNgcuFv49eQ1nUg79aHA-8k2tcMn_4CM3OXTkKgjofHMVyh7WOTieHLdSQkC0oh7CJBCYge-dDr61S3H2hL5kb_6FY65OLuh86DQ9G7NqhjBtWZLOxCNxxPDvDBFfxs3_xOAo&usqp=CAc">
+<h3>Ayaz ARO PDS floral attar</h3>
+<h5>₹249</h5>
+<button onclick="addToCart('Ayaz ARO PDS floral attar', 249)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQFiqXUyxdfrkowh9JdxUEa7K7RurNxx8tKt1X-CrXUMP6D-kxbodlbAgQxGLGRSYoBNHqISMNGR9NXDtYnKYru__JeNH_zyxJZJCawMDUZ2P6nQzo9qGrOrw&usqp=CAc">
+<h3>Malik AI OUD by HASANOUD 12ml attar</h3>
+<h5>₹49,999</h5>
+<button onclick="addToCart('Malik AI OUD by HASANOUD 12ml attar', 49,999)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRrpdwuEu3uvvUrsG1vIYcc8OObEYkVhsczouo3Vhmkv_EDgNJHRqdFHp1MoWXRtaZik7pvXSWkMJpaF4Jm--tVc34WVLCfIiammrA4QFrSNuU7l9OiPnZeBrKjJbzAJ8GY7zzQkVY&usqp=CAc">
+<h3>Just herbs Fine Diomand premium Attar</h3>
+<h5>₹351</h5>
+<button onclick="addToCart('Just herbs Fine Diomand premium Attar', 351)">Add to cart</button><br>
+<button>Buy now</button>
+</div>
+
+</section>
+
+<footer>
+<p>Lucent Nectar Perfumery</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+checkLogin();
+</script>
+
+</body>
+</html>
